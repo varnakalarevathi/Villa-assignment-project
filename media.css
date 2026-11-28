@@ -1,0 +1,272 @@
+@media (max-width: 992px) {
+        
+        /* Banner */
+    
+    .bannerImage {
+        height: 400px;
+    }
+
+    .bannerTitle {
+        font-size: 32px;
+    }
+
+
+         /* Apartment Section */
+
+    .apartmentimage {
+        height: 350px;
+    }
+/* Video Section */
+
+    .videoHeading h2 {
+        font-size: 30px;
+    }
+
+    .videoFrameImage {
+        height: 350px;
+    }
+
+        /* Achievement Section */
+
+    .achievmentBox {
+        margin-left: 0;
+    }
+
+    .achievmentBoxMain {
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    /* Best Deal */
+
+    .propertyTabs {
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-top: 20px;
+    }
+
+
+        /* Property Description */
+
+    .propertyDescription {
+        padding: 20px 15px;
+    }
+    /* Contact Map */
+
+    .contactMap {
+        height: 350px;
+    }
+
+
+}
+
+
+
+@media (max-width: 768px)
+
+/* @media (max-width:992px) */
+{
+
+
+    .socialIcons{
+ justify-content:center;
+}
+
+.topContact{
+flex-wrap: wrap;
+ 
+}
+
+.bannerImage {
+        height: 400px;
+
+    }
+
+    .bannerTitle {
+
+        font-size: 32px;
+
+    }
+
+
+    .apartmentimage{
+        height: 350px;
+        /* padding:0px 0px 0px 40px; */
+        /* margin-left: 30px; */
+    }
+    .achievementSection {
+    padding: 50px 0;
+}
+    .achievmentBox {
+        margin-left: 0;
+        flex-direction: column;
+    }
+
+   .propertyTabs {
+    /* justify-content: flex-start; */
+    margin-top: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+        flex-wrap: wrap;
+        margin-top: 20px;
+}
+
+
+
+.propertyDetailsCard {
+    margin-bottom: 30px;
+}
+
+.propertyMainImage {
+    margin-bottom: 30px;
+}
+
+.propertyDescription {
+    padding: 20px 15px;
+}
+
+.propertiesHeading h2 {
+    font-size: 28px;
+}
+
+.propertyImage img {
+    height: 200px;
+}
+
+.contactSection {
+    padding-top: 70px;
+    padding-bottom: 180px;
+}
+
+.contactContent {
+    margin-top: -120px;
+}
+
+.contactMap {
+    margin-bottom: 30px;
+    height: 350px;
+}
+
+.contactInfoCard {
+    margin-bottom: 20px;
+}
+
+
+
+
+
+   .property-detail-banner {
+
+        height: 200px;
+
+    }
+
+    .property-info-card {
+
+        margin-top: 30px;
+
+    }
+
+
+}
+
+
+
+@media (max-width: 576px) {
+
+    
+    /* Banner */
+
+    .bannerImage {
+        height: 300px;
+    }
+
+    .bannerTitle {
+        font-size: 24px;
+    }
+
+    .locationLabel {
+        font-size: 10px;
+        padding: 6px 8px;
+    }
+
+
+    /* Apartment Section */
+
+    .apartmentimage {
+        height: 280px;
+    }
+
+    .apartmentHeading {
+        font-size: 24px;
+    }
+
+
+    /* Video Section */
+
+    .videoHeading h2 {
+        font-size: 24px;
+    }
+
+    .videoFrameImage {
+        height: 250px;
+    }
+
+
+    /* Achievement Section */
+
+    .achievmentBoxMain {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .achievmentBox {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+
+    /* Best Deal */
+
+    .propertyTabs button {
+        padding: 10px 15px;
+        font-size: 12px;
+    }
+
+
+    /* Property Cards */
+
+    .propertyCard {
+        padding: 15px;
+    }
+
+
+    /* Property Description */
+
+    .propertyDescription {
+        padding: 15px;
+    }
+
+
+    /* Contact Section */
+
+    .contactForm {
+        padding: 20px;
+    }
+
+    .contactMap {
+        height: 250px;
+    }
+
+
+    /* Footer */
+
+    .footerContent p {
+        font-size: 11px;
+    }
+
+
+
+
+
+}

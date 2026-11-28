@@ -1,0 +1,1203 @@
+/* ================= GENERAL SETTINGS ================= */
+*{
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+body{
+ font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ================= TOP HEADER ================= */
+.headerTop{
+ background-color: #ffffff;
+ padding-top: 8px;
+ padding-bottom: 8px;
+ border-bottom: 1px solid #eeeeee;
+ 
+}
+
+/* Email and Location */
+.topContact{
+ display: flex;
+ align-items: center;
+ gap: 25px;
+ 
+}
+.contactitem{
+ display: inline-flex;
+ align-items: center;
+ gap: 6px;
+
+ font-size: 12px;
+ color: #777777;
+
+white-space: nowrap;
+ 
+}
+.contactitem i{
+ color: #f35525;
+ font-size: 14px;
+
+}
+
+/* Social Media Icons */
+.socialIcons{
+ display: flex;
+ justify-content: flex-end;
+ align-items: center;
+ gap: 8px;
+
+}
+.socialIcons a{
+ display: inline-flex;
+ justify-content: center;
+ align-items: center;
+
+ width: 22px;
+ height: 22px;
+
+ background-color: #eeeeee;
+ color: #777777;
+
+ border-radius: 50%;
+ text-decoration: none;
+
+ font-size: 12;
+
+ transition: 0.3s;
+}
+.socialIcons a:hover{
+ background-color: #f35525;
+ color: #ffffff;
+}
+
+/* ================= NAVIGATION BAR ================= */
+
+.villaNavbar{
+ background-color: #ffffff;
+ padding: 12px 0px;
+}
+
+/* VILLA Logo */
+.villaLogo{
+ font-size: 20px;
+ font-weight: 800;
+ color: #222222 !important;
+ letter-spacing: 1px;
+
+}
+
+/* Navigation Links */
+
+.villaNavbar .navbar-nav {
+    gap: 22px;
+}
+
+.villaNavbar .nav-link {
+    font-size: 12px;
+    font-weight: 800;
+    color: #222222;
+
+    transition: color 0.3s;
+}
+
+#navbarMenu .active {
+    color: #f35525;
+}
+.nav-link:hover{
+ color: #f35525;
+}
+
+
+
+
+/* ================= SCHEDULE A VISIT BUTTON ================= */
+
+.scheduleButton {
+    position: relative;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    height: 30px;
+    padding: 0 20px 0 40px;
+
+    background-color: #1e1e1e;
+    color: #ffffff;
+
+    border-radius: 25px;
+    text-decoration: none;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    white-space: nowrap;
+
+    transition: background-color 0.3s;
+}
+
+/* Red Calendar Circle */
+
+.calendarIcon {
+    position: absolute;
+
+    left: -2px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 30px;
+    height: 30px;
+
+    background-color: #f35525;
+    color: #ffffff;
+
+    border-radius: 50%;
+
+    font-size: 15px;
+}
+
+
+
+
+
+
+
+
+/* =========================================
+   CAROUSEL BANNER SECTION
+========================================= */
+
+.bannerSection {
+    width: 100%;
+    position: relative;
+}
+
+
+/* =========================================
+   BANNER IMAGE
+========================================= */
+
+.bannerImage {
+
+    width: 100%;
+
+    height: 550px;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    display: block;
+
+}
+
+
+/* =========================================
+   DARK OVERLAY
+========================================= */
+
+.bannerOverlay {
+
+    position: absolute;
+
+    top: 0;
+
+    left: 0;
+
+    width: 100%;
+
+    height: 100%;
+
+    background-color: rgba(0, 0, 0, 0.45);
+
+    z-index: 1;
+
+}
+
+
+/* =========================================
+   BANNER TEXT CONTENT
+========================================= */
+
+.bannerContent {
+
+    position: absolute;
+
+    top: 50%;
+
+    left: 0;
+
+    width: 100%;
+
+    transform: translateY(-50%);
+
+    z-index: 2;
+
+}
+
+
+/* =========================================
+   LOCATION LABEL
+========================================= */
+
+.locationLabel {
+
+    display: inline-block;
+
+    background-color: #ffffff;
+
+    color: #222222;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    padding: 8px 12px;
+
+    margin-bottom: 15px;
+
+}
+
+
+/* =========================================
+   BANNER HEADING
+========================================= */
+
+.bannerTitle {
+
+    color: #ffffff;
+
+    font-size: 40px;
+
+    font-weight: 800;
+
+    line-height: 1.15;
+
+    letter-spacing: 0.5px;
+
+    margin-top: 15px;
+
+    margin-bottom: 0;
+
+}
+
+
+/* =========================================
+   CAROUSEL INDICATORS
+========================================= */
+
+.bannerSection .carousel-indicators {
+
+    bottom: 0;
+
+    margin-bottom: 0;
+
+}
+
+
+.bannerSection .carousel-indicators button {
+
+    width: 15px;
+
+    height: 15px;
+    border-radius: 50%;
+
+    background-color: #ffffff;
+
+    border: 0;
+
+    opacity: 0.5;
+
+    margin: 0 4px;
+
+}
+
+
+.bannerSection .carousel-indicators button.active {
+
+    background-color: #f35525;
+
+    opacity: 1;
+
+}
+
+
+
+/* ==========================================
+   BEST APARTMENT & SEA VIEW SECTION
+========================================== */
+
+.apartmentSection{
+    width: 100%;
+    background-color: #ffffff;
+
+
+ 
+}
+
+.apartmentimageBox{
+    position: relative;
+    width: 100%;
+
+}
+.apartmentimage{
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    border-radius: 3px;
+    
+    
+}
+
+/* ==========================================
+   FLOATING ORANGE ICON
+========================================== */
+
+.apartmenticon{
+    width: 70px;
+    height: 67px;
+    background-color: #f35525;
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    position: absolute;
+    bottom: -25px;
+    left: -20px;
+    z-index: 2;
+
+}
+
+/* ==========================================
+   COLUMN 2: APARTMENT DETAILS
+========================================== */
+
+.apartmentDetails{
+   padding:10px 15px;
+
+}
+
+.sectionLabel{
+    color:#f35525;
+    font-size: 16px;
+    font-weight:700;
+    text-transform: uppercase;
+}
+.apartmentHeading{
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #222222;
+    margin-top: 20px;
+    margin-bottom: 20px;
+
+}
+.apartmentDetails hr{
+    border: 0;
+    border-top: 1px solid #eeeeee;
+    margin: 18px 0;
+    opacity: 0.1;
+}
+.descriptionHeading{
+    color: #f35525;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+.apartmentText{
+    color: #777777;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+.descriptionHeading{
+    color: #000000;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    margin-top: 18px;
+}
+.bestVilla{
+    color: #000000;
+    font-weight: 700;
+}
+.bestService{
+color: blue;
+    font-weight: 700;
+}
+
+/* ==========================================
+   COLUMN 3: PROPERTY INFORMATION CARD
+========================================== */
+
+.propertyInfoCard {
+width: 100%;
+background-color: #ffffff;
+color: #000000;
+padding: 20px;
+box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+border-radius: 5px;
+}
+
+/* Individual Information Item */
+
+.infoItem {
+display: flex;
+align-items: center;
+gap: 15px;
+padding: 15px 0;
+border-bottom: 1px solid #eeeeee;
+}
+
+/* Remove Bottom Border from Last Item */
+
+.infoItem {
+border-bottom: none;
+}
+
+/* PNG Icon Container */
+
+.infoimg {
+width: 55px;
+height: 55px;
+display: flex;
+justify-content: center;
+align-items: center;
+flex-shrink: 0;
+}
+
+.infoimg img {
+width: 50px;
+height: 50px;
+object-fit: contain;
+display: block;
+}
+
+/* Information Text */
+
+.infoText {
+flex: 1;
+}
+
+.infoText h5 {
+font-size: 17px;
+font-weight: 600;
+color: #222222;
+margin-bottom: 5px;
+}
+
+.infoText p {
+font-size: 14px;
+color: #555555;
+margin-bottom: 0;
+}
+
+
+/* ==========================================
+   Get Closer View & Different Feeling Section
+========================================== */
+
+/* VIDEO VIEW SECTION */
+.videoSection {
+width: 100%;
+background-image: url("./images/video-bg.jpg");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+position: relative;
+
+
+padding-top: 100px;
+padding-bottom: 250px;
+
+}
+/* DARK OVERLAY */
+.videoSection::before {
+content: "";
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+
+background-color: rgba(0, 0, 0, 0.5);
+}
+
+/* VIDEO HEADING */
+.videoHeading{
+    position: relative;
+    z-index: 1;
+
+}
+.videoHeading h6 {
+color: #f35525;
+font-size: 15px;
+font-weight: 700;
+text-transform: uppercase;
+margin-bottom: 20px;
+}
+.videoHeading h2 {
+color: #ffffff;
+font-size: 36px;
+font-weight: 700;
+line-height: 1.4;
+}
+
+
+
+
+/* VIDEO PREVIEW SECTION */
+.videoPreviewSection {
+width: 100%;
+margin-top: -180px;
+position: relative;
+z-index: 2;
+}
+/* VIDEO FRAME */
+.videoFrame {
+width: 100%;
+position: relative;
+border-radius: 10px;
+overflow: hidden;
+}
+/* VIDEO IMAGE */
+.videoFrameImage {
+width: 100%;
+height: 450px;
+object-fit: cover;
+display: block;
+border-radius: 10px;
+}
+/* PLAY BUTTON */
+.playButton {
+width: 40px;
+height: 40px;
+background-color: #ffffff;
+color: #f35525;
+border-radius: 50%;
+display: flex;
+justify-content: center;
+align-items: center;
+
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+
+text-decoration: none;
+box-shadow: 0 0 0 15px rgba(243, 85, 37, 0.25);
+}
+
+
+
+/* ACHIEVEMENT COUNTERS SECTION */
+
+.achievementSection{
+    width: 100%;
+    padding:80px 0px;
+
+}
+
+/* INDIVIDUAL COUNTER BOX */
+
+.achievmentBox{
+    width: 100%;
+    min-height: 110px;
+    background-color: #ffeee9;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    padding: 20px 50px;
+    position: relative;
+    margin-left:-170px;
+    gap: 20px;
+   
+}
+
+.achievmentBoxMain{
+    display: flex;
+    align-items: center;
+    gap: 200px;
+}
+/* COUNTER NUMBER */
+
+.achievmentBox h2{
+    color: #f35525;
+    font-size: 32px;
+    font-weight: 700;
+    margin: 0 25px 0 0;
+}
+
+/* COUNTER DESCRIPTION */
+
+.achievmentBox p {
+  color: #1e1e1e;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.5;
+  
+  margin: 0;
+
+}
+
+/* ORANGE DECORATIVE CIRCLE */
+.achievmentBox::after {
+content: "";
+width: 45px;
+height: 45px;
+
+background-color: #f35525;
+
+border-radius: 50%;
+
+position: absolute;
+top: -15px;
+right: -15px;
+}
+
+
+
+
+/* BEST DEAL SECTION */
+.bestDealSection {
+width: 100%;
+padding-top: 80px;
+padding-bottom: 50px;
+background-color: #ffffff;
+}
+/* BEST DEAL HEADING */
+.bestDealHeading h6 {
+color: #f35525;
+font-size: 11px;
+font-weight: 700;
+text-transform: uppercase;
+margin-bottom: 20px;
+}
+.bestDealHeading h2 {
+color: #1e1e1e;
+font-size: 28px;
+font-weight: 700;
+line-height: 1.4;
+margin-bottom: 0;
+}
+
+
+
+/* PROPERTY CATEGORY BUTTONS */
+.propertyTabs {
+display: flex;
+justify-content: flex-end;
+align-items: center;
+gap: 15px;
+}
+.propertyTabs button {
+background-color: #1e1e1e;
+color: #ffffff;
+border: none;
+border-radius: 5px;
+
+padding: 15px 25px;
+
+font-size: 15px;
+font-weight: 600;
+
+cursor: pointer;
+}
+/* ACTIVE BUTTON */
+.propertyTabs button.active {
+background-color: #f35525;
+}
+
+
+
+
+
+/* PROPERTY DETAILS ROW */
+.PropertyDetailsRow {
+padding-top: 20px;
+padding-bottom: 50px;
+}
+/* COLUMN 1: PROPERTY INFORMATION CARD */
+.propertydetailsCard {
+width: 100%;
+padding: 20px;
+background-color: #ffffff;
+box-shadow: 0 0 15px rgba(0, 0, 0, 0.10);
+border-radius: 8px;
+}
+.propertydetailsCard ul {
+list-style: none;
+padding: 0;
+margin: 0;
+}
+.propertydetailsCard li {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 15px 0;
+border-bottom: 1px solid #eeeeee;
+}
+.propertydetailsCard li {
+border-bottom: none;
+}
+.propertydetailsCard span {
+color: #aaaaaa;
+font-size: 14px;
+}
+.propertydetailsCard strong {
+color: #1e1e1e;
+font-size: 16px;
+}
+
+
+/* COLUMN 2: PROPERTY IMAGE */
+.propertyMainImage {
+width: 100%;
+}
+.propertMainImage img {
+width: 100%;
+height: 350px;
+object-fit: cover;
+display: block;
+}
+
+
+/* COLUMN 3: PROPERTY DESCRIPTION */
+
+.propertyDescription {
+width: 100%;
+padding: 0px 40px;
+}
+.propertyDescription h4 {
+font-size: 18px;
+font-weight: 700;
+margin-bottom: 25px;
+color: #1e1e1e;
+}
+.propertyDescription p {
+font-size: 13px;
+line-height: 1.8;
+color: #555555;
+margin-bottom: 30px;
+
+}
+
+
+/* SCHEDULE BUTTON */
+.schedule-btn {
+    position: relative;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+
+    height: 30px;
+    padding: 0 20px 0 40px;
+
+    background-color: #1e1e1e;
+    color: #ffffff;
+
+    border-radius: 25px;
+    text-decoration: none;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    white-space: nowrap;
+
+    transition: background-color 0.3s;
+}
+
+/* Red Calendar Circle */
+
+.calendarIcon {
+    position: absolute;
+
+    left: -2px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 30px;
+    height: 30px;
+
+    background-color: #f35525;
+    color: #ffffff;
+
+    border-radius: 50%;
+
+    font-size: 15px;
+}
+
+
+
+/* PROPERTIES SECTION */
+
+.propertiesSection{
+    width: 100%;
+    padding: 80px 0px;
+    background-color: #ffffff;
+}
+
+/* PROPERTIES HEADING */
+
+.propertiesHeading{
+    margin-bottom: 50px;
+}
+
+.propertiesHeading h6{
+    color: #f35525;
+    font-size: 10px;
+    font-weight: 800;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+.propertiesHeading h2{
+    color: #1e1e1e;
+    font-size: 32px;
+    font-weight: 900;
+    line-height: 1.4;
+    margin-bottom: 0;
+}
+
+
+
+/* PROPERTY CARD */
+
+.propertyCard{
+    width: 100%;
+    background-color: #fafafa;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+/* PROPERTY IMAGE */
+
+.propertyImage{
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.propertyImage img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    border-radius: 5px;
+}
+
+/* CATEGORY AND PRICE */
+
+.propertyCategary{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.propertyCategary span{
+    background-color: #fbd9cf;
+    color: #1e1e1e;
+    font-size: 11px;
+    padding: 6px 12px;
+    border-radius: 5px;
+
+}
+.propertyCategary h5{
+    color: #f35525;
+    font-size: 14px;
+    font-weight: 800;
+    margin: 0;
+
+}
+/* PROPERTY ADDRESS */
+
+.propertyContent h4 {
+color: #1e1e1e;
+font-size: 16px;
+font-weight: 700;
+margin-bottom: 20px;
+}
+
+/* PROPERTY FEATURES */
+
+.prpertyFeatures{
+display: flex;
+flex-wrap: wrap;
+gap: 10px 15px;
+list-style: none;
+padding: 0;
+margin: 0;
+
+border-bottom: 1px solid #eeeeee;
+padding-bottom: 20px;
+transition: 0.3s;
+}
+
+.prpertyFeatures li{
+    color: #555555;
+    font-size: 11px;
+
+}
+.prpertyFeatures strong{
+    color: #1e1e1e;
+    font-weight: 700;
+
+}
+
+/* SCHEDULE BUTTON */
+
+.propertyButton{
+    text-align: center;
+    margin-top: 20px;
+
+}
+.propertyButton a{
+    display: inline-block;
+    background-color: #1e1e1e;
+    color: #ffffff;
+
+    padding: 10px 25px;
+    border-radius: 25px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    text-decoration: none;
+    transition: 0.3s;
+
+}
+.propertyButton a:hover {
+background-color: #f35525;
+}
+
+
+/* CONTACT US SECTION */
+
+.contactSection{
+    width: 100%;
+    /* min-height: 350px; */
+    background-image: url("./images/contact-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    position: relative;
+    padding: 100px 0px 200px 0px;
+}
+
+/* DARK OVERLAY */
+
+.contactSection::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    /* height: 100%; */
+    background-color: rgba(0, 0, 0, 0.65);
+}
+
+/* CONTACT HEADING */
+
+.contactHeading{
+    position: relative;
+    z-index: 1;
+}
+.contactHeading h6{
+    color: #f35525;
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.contactHeading h2{
+    color: #ffffff;
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 1.4;
+}
+
+
+/* CONTACT CONTENT */
+
+.contactContent{
+    position: relative;
+    z-index: 2;
+    margin-top: 50px;
+}
+
+/* CONTACT MAP */
+
+.contactMap{
+    width: 100%;
+    height: 450px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+.contactMap img{
+    width: 100%;
+    /* height: 100%; */
+    object-fit: cover;
+    display: block;
+}
+
+/* CONTACT FORM CARD */
+.contactForm{
+    width: 100%;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
+}
+
+/* FORM LABELS */
+
+.contactForm label{
+    display: block;
+    color: #1e1e1e;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+/* FORM INPUTS AND TEXTAREA */
+.contactForm input,.contactForm textarea {
+
+    width: 100%;
+    background-color: #f6f6f6;
+    border: none;
+    outline: none;
+    border-radius: 25px;
+    padding: 12px 15px;
+    font-size: 12px;
+    margin-bottom: 20px;
+
+}
+
+/* TEXTAREA */
+
+.contactForm textarea{
+    border-radius: 15px;
+    resize: vertical;
+}
+
+/* SUBMIT BUTTON */
+.contactForm button{
+    background-color: #1e1e1e;
+    color: #ffffff;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 25px;
+    font-size: 12px;
+    font-weight: 700px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contactForm button:hover{
+    background-color: #f35525;
+}
+
+
+/* CONTACT INFORMATION ROW */
+.contactInfoRow{
+        margin: 30px 0 80px 0;
+    
+}
+
+/* CONTACT INFORMATION CARD */
+
+.contactInfoCard{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.10) ;
+}
+
+/* CONTACT ICON */
+.contactInfoCard i{
+    color: #f35525;
+    font-size: 30px;
+
+}
+
+/* CONTACT TEXT */
+.contactInfoText h5{
+color: #1e1e1e;
+
+font-size: 15px;
+font-weight: 700;
+
+margin-bottom: 5px;
+
+}
+
+.contactInfoText p{
+color: #aaaaaa;
+
+font-size: 15px;
+font-weight: 700;
+
+margin-bottom: 0;
+
+}
+
+
+/* Add this small CSS improvement: */
+.contactForm input:focus,
+.contactForm textarea:focus {
+    box-shadow: 0 0 0 2px rgba(243, 85, 37, 0.25);
+}
+
+/* FOOTER SECTION */
+
+.footerSection{
+    width: 100%;
+    background-color: #1e1e1e;
+    padding: 30px 0;
+    /* margin-top: -50px; */
+}
+.footerContent{
+    text-align: center;
+}
+/* COPYRIGHT TEXT */
+.footerContent p{
+
+color: #ffffff;
+
+font-size: 13px;
+
+font-weight: 400;
+
+margin: 0;
+
+line-height: 1.8;
+
+}
+
+
+
+

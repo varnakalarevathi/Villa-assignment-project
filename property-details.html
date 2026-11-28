@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Villa Website-Property Details</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Custom CSS : style.css and media.css -->
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <link rel="stylesheet" href="property-details.css">
+    <link rel="stylesheet" href="media.css">
+
+</head>
+
+<body>
+    <!-- ================= TOP HEADER ================= -->
+    <header class="container-fluid headerTop px-lg-5">
+        <div class="row align-items-center ">
+            <!-- Email and Location -->
+            <div class="col-lg-6 col-12 topContact">
+
+                <span class="contactItem">
+                    <i class="fa-regular fa-envelope"></i>
+                </span>
+                <span>info@company.com</span>
+
+                <span class="contactItem">
+                    <i class="fa-regular fa-map"></i>
+                </span>
+                <span>Sunny Isles Beach, FL 33160</span>
+
+            </div>
+
+            <!-- Social Media Icons -->
+
+            <div class="col-lg-6 col-12 socialMediaIcon text-lg-end text-center">
+                <a href="#" area-label="Facebook">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+                <a href="#" area-label="Twitter">
+                    <i class="fa-brands fa-twitter"></i>
+                </a>
+                <a href="#" area-label="Linkedin">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+                <a href="#" area-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- ================= NAVIGATION BAR ================= -->
+
+    <nav class="navbar navbar-expand-lg navbar-light villaNavbar">
+        <div class="container-fluid px-lg-5">
+            <!-- Website Logo -->
+            <a class="navbar-brand villaLogo " href="#">
+                <!-- it may be image also -->
+                VILLA
+            </a>
+
+
+            <!-- Mobile Toggle Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu"
+                aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navigation Menu -->
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="property.html">Properties</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="property-details.html">Property Details</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact-Us.html">Contact Us</a>
+                    </li>
+                    <!-- Schedule a Visit Button -->
+                    <li class="nav-item ms-lg-3">
+                        <a class="scheduleButton" href="#">
+                            <span class="calendarIcon">
+                                <i class="fa-regular fa-calendar"></i>
+                            </span>
+                            <span class="scheduleText">
+                                Schedule a Visit
+                            </span>
+                        </a>
+                    </li>
+                </ul>
+
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- =====================================================
+     PAGE BANNER SECTION_SINGLE PROPERTIES
+===================================================== -->
+
+    <!-- property-details-page-banner -->
+    <section class="property-details-page-banner">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 offset-lg-4">
+                    <div class="property-details-page-heading text-center">
+                        <h6>HOME/SINGLE PROPERTY</h6>
+                        <h1>SINGLE PROPERTY</h1>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- APPARTMENT SECTION -->
+    <section class="appartmentSection">
+        <div class="container">
+            <!-- PROPERTY DETAILS ROW -->
+            <div class="row g-lg-4">
+                <!-- LEFT COLUMN_ APPARTMENT PROPERTY -->
+                <div class="col-lg-8 col-md-6 col-12">
+                    <div class="propertyCard">
+                        <!-- PROPERTY IMAGE -->
+                        <div class="propertyImage">
+                            <img src="./images/property-01.jpg" class="img-fluid" alt="Appartment">
+                        </div>
+                        <!-- PROPERTY HEADING -->
+                        <div class="property-heading">
+
+                            <span class="property-category">
+                                Apartment
+                            </span>
+
+                            <h4>24 New Street Miami, OR 24560</h4>
+
+                        </div>
+                        <!-- Property Description -->
+                        <div class="property-description">
+                            <p>
+                                Get the best villa agency HTML CSS Bootstrap Template
+                                for your company website. XYZ provides you the best
+                                service in the world. Please tell your friends about it.
+                                Thank you.
+                            </p>
+                            <p>
+                                When you look for best websites, you can simply type
+                                XYZ in any search engine website. In addition, you can
+                                type XYZ Digital Marketing, XYZ Corporate Layouts, etc.
+                            </p>
+
+                        </div>
+
+                        <!-- ACCORDION -->
+
+                        <div class="accodion property-accordion" id="propertyAccordion">
+                            <!-- QUESTION-1 -->
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#answerOne" area-expanded="true">
+                                        Best useful links ?
+                                    </button>
+                                </h2>
+                                <div id="answerOne" class="accordion-collapse collapse show"
+                                    data-bs-parrent="#propertyAccordion">
+                                    <div class="accordion-body">
+
+                                        Dolor almesit amet, consectetur
+                                        adipiscing elit, sed doesn't eiusmod
+                                        tempor incididunt ut labore et dolore
+                                        magna aliqua.
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <!-- QUESTION 2 -->
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#answerTwo" area-expanded="false">
+                                        How does this work?
+                                    </button>
+                                </h2>
+                                <div id="answerTwo" class="accordion-collapse collapse"
+                                    data-bs-parrent="#propertyAccordion">
+                                    <div class="accordion-body">
+
+                                        Our property agency provides complete
+                                        information about the property,
+                                        documentation and payment process.
+
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <!-- QUESTION 2 -->
+
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#answerThree" area-expanded="false">
+                                        Why is Villa the best?
+                                    </button>
+                                </h2>
+                                <div id="answerThree" class="accordion-collapse collapse"
+                                    data-bs-parrent="#propertyAccordion">
+                                    <div class="accordion-body">
+
+                                        We provide professional property
+                                        services and customer support.
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+                <!-- RIGHT COLUMN -->
+
+
+                <div class="col-lg-4">
+                    <!-- 
+                        PROPERTY INFORMATION CARD – RIGHT COLUMN
+                        -->
+                    <div class="property-info-card">
+                        <!-- Item-1 -->
+                        <div class="info-item">
+                            <img src="./images/info-icon-01.png" alt="">
+                            <div>
+                                <h5>450 m2</h5>
+
+                                <p>Total Flat Space</p>
+
+                            </div>
+                        </div>
+                        <!-- Item-2 -->
+                        <div class="info-item">
+                            <img src="./images/info-icon-02.png" alt="">
+                            <div>
+                                <h5>Contract</h5>
+
+                                <p>Contract Ready</p>
+
+                            </div>
+                        </div>
+
+
+                        <!-- Item-3 -->
+                        <div class="info-item">
+                            <img src="./images/info-icon-03.png" alt="">
+                            <div>
+                                <h5>Payment</h5>
+
+                                <p>Payment Process</p>
+
+                            </div>
+                        </div>
+
+
+                        <!-- Item-4 -->
+                        <div class="info-item">
+                            <img src="./images/info-icon-04.png" alt="">
+                            <div>
+                                <h5>Safty</h5>
+
+                                <p>24/7 Under Control</p>
+
+                            </div>
+                        </div>
+
+
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+<!-- =============================================
+   BEST DEAL SECTION_FIND YOUR BEST DEAL RIGHT NOW
+===================================================  -->
+    <!-- BEST DEAL SECTION -->
+    <section class="bestDealSection">
+        <div class="container">
+
+            <div class="row align-items-end">
+
+                <!-- LEFT SIDE: HEADING -->
+
+                <div class="col-lg-4 col-md-12 ">
+
+                    <div class="bestDealHeading">
+
+                        <h6>| BEST DEAL</h6>
+
+                        <h2>Find Your Best Deal Right Now!</h2>
+
+                    </div>
+
+                </div>
+
+                <!-- RIGHT SIDE: CATEGORY BUTTONS -->
+
+                <div class="col-lg-8 col-md-12">
+
+                    <div class="propertyTabs">
+                        <button class="active">Appartment</button>
+                        <button>Villa House</button>
+                        <button>Penthouse</button>
+                    </div>
+                </div>
+
+            </div>
+            <div class="row PropertyDetailsRow align-items-center mt-5">
+                <!-- COLUMN 1: PROPERTY INFORMATION -->
+                <div class="col-lg-3 col-md-6 col-12">
+                    <div class="propertydetailsCard">
+                        <ul>
+                            <li>
+                                <span>Total Flat Space</span>
+                                <strong>185 m2</strong>
+                            </li>
+                            <li>
+                                <span>Floor Number</span>
+                                <strong>26th</strong>
+                            </li>
+                            <li>
+                                <span>Number of Rooms</span>
+                                <strong>4</strong>
+                            </li>
+                            <li>
+                                <span>Parking Available</span>
+                                <strong>Yes</strong>
+                            </li>
+                            <li>
+                                <span>Payment Process</span>
+                                <strong>bank</strong>
+                            </li>
+
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- COLUMN 2: PROPERTY IMAGE -->
+                <div class="col-lg-6 col-md-6 cpl-12">
+                    <div class="propertMainImage">
+                        <img src="./images/property-05.jpg" alt="Apartment Property" class="imgFluid">
+                    </div>
+                </div>
+
+
+                <div class="col-lg-3 col-md-12 col-12 ">
+                    <div class="propertyDescription">
+                        <h4>Extra Info About Property</h4>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing
+                            elit. Do eiusmod tempor incididunt ut labore et
+                            dolore magna aliqua.
+                        </p>
+                        <p>When you need free CSS templates, you can simply
+                            search for TemplateMo website.
+                        </p>
+                        <a class="schedule-btn" href="#">
+                            <span class="calendarIcon">
+                                <i class="fa-regular fa-calendar"></i>
+                            </span>
+                            <span class="scheduleText">
+                                Schedule a Visit
+                            </span>
+                        </a>
+
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+  <!-- FOOTER SECTION -->
+    <footer class="footerSection">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="footerContent">
+                        <p>Copyright © 2048 Villa Agency Co., Ltd.
+                            All Rights Reserved.
+                            Design: XYZ
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Bootstrap JavaScript link -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+
+</html>

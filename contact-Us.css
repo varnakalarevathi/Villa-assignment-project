@@ -1,0 +1,366 @@
+*{
+ margin: 0;
+ padding: 0;
+ font-family: Arial, Helvetica, sans-serif;
+ box-sizing: border-box;
+ list-style: none;
+ 
+}
+ /* ================= TOP HEADER =================  */
+
+ .headerTop{
+  background-color: #ffffff;
+  padding: 8px 0;
+  border-bottom: 1px solid #eeeeee;
+ }
+
+ /* Email and Location */
+ .topContact{
+  display: flex;
+  align-items: center;
+  gap: 25px;
+
+ }
+
+ .contactItem{
+ display: inline-flex;
+ align-items: center;
+ gap: 6px;
+
+ font-size: 12px;
+ color: #777777;
+
+ white-space: nowrap;
+ }
+
+ .contactItem i{
+ color: #f35525;
+ font-size: 16px;
+
+}
+
+/* Social Media Icons */
+
+.socialMediaIcon{
+  display: flex;
+ justify-content: flex-end;
+ align-items: center;
+ gap: 8px;
+}
+.socialMediaIcon a{
+  display: inline-flex;
+ justify-content: center;
+ align-items: center;
+
+ width: 25px;
+ height: 25px;
+
+ background-color: #eeeeee;
+ color: #777777;
+ text-decoration: none;
+ border-radius: 50%;
+
+
+ font-size: 12;
+
+ transition: 0.3s;
+}
+.socialMediaIcon a:hover{
+  background-color: #f35525;
+  color: #ffffff;
+}
+/* ================= NAVIGATION BAR ================= */
+.villaNavbar{
+  background-color: #ffffff;
+  padding: 12px 0;
+}
+/* VILLA Logo */
+.villaLogo{
+   font-size: 20px;
+ font-weight: 800;
+ color: #222222 !important;
+ letter-spacing: 1px;
+}
+/* Navigation Links */
+
+.villaNavbar .navbar-nav{
+  gap: 20px;
+}
+.navbar-nav  .nav-link{
+  font-size: 12px;
+    font-weight: 800;
+    color: #222222;
+
+    transition: color 0.3s;
+}
+#navbarMenu .active {
+    color: #f35525;
+}
+.nav-link:hover{
+ color: #f35525;
+}
+
+/* ================= SCHEDULE A VISIT BUTTON ================= */
+
+.scheduleButton {
+    position: relative;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    height: 30px;
+    padding: 0 20px 0 40px;
+
+    background-color: #1e1e1e;
+    color: #ffffff;
+
+    border-radius: 25px;
+    text-decoration: none;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    white-space: nowrap;
+
+    transition: background-color 0.3s ease;
+}
+
+/* Red Calendar Circle */
+
+.calendarIcon {
+    position: absolute;
+
+    left: 0;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 25px;
+    height: 25px;
+
+    background-color: #f35525;
+    color: #ffffff;
+
+    border-radius: 50%;
+
+    font-size: 15px;
+    z-index: 2;
+}
+
+
+
+.scheduleButton:hover {
+    background-color: #f35525;
+    color: #ffffff;
+}
+
+
+/* =====================================================
+     PAGE BANNER SECTION_SINGLE PROPERTIES
+===================================================== */
+
+ /*property-details-page-banner */
+.property-details-page-banner{
+  width: 100%;
+  height: 300px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+
+  background-image: url("./images/page-heading-bg.jpg");
+  background-size: cover;
+
+}
+ .property-page-banner {
+    width: 100%;
+    height: 300px;
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+
+    background-image:
+       
+        url("./images/page-heading-bg.jpg");
+
+   
+    background-size: cover;
+}
+
+.property-details-page-heading h6{
+  width: 150px;
+background: #ffffff;
+color: #1e1e1e;
+font-size: 10px;
+font-weight: 700;
+text-transform: uppercase;
+margin-bottom: 20px;
+padding: 7px 0;
+margin-left: 130px;
+}
+
+.property-details-page-heading h1{
+  color: #ffffff;
+font-size: 36px;
+font-weight: 700;
+line-height: 1.4;
+}
+
+/* =========================================
+     CONTACT US /DETAILS/FORM
+========================================== */
+.contact-us-section{
+  margin-top: 80px;
+}
+.contact-us-details{
+ width: 100%;
+padding-bottom: 50px;
+background-color: #ffffff;
+}
+.contact-us-details span{
+  display: inline-block;
+ color: #f35525;
+font-size: 11px;
+font-weight: 700;
+text-transform: uppercase;
+margin-bottom: 20px;  
+}
+
+.contact-us-details h2{
+ color: #1e1e1e;
+font-size: 28px;
+font-weight: 700;
+line-height: 1.4;
+margin-top: 25px;
+margin-bottom: 0;
+}
+
+.contact-us-details p{
+ color: #1e1e1e;
+font-size: 13px;
+font-weight: 500;
+line-height: 1.4;
+margin-top: 25px;
+margin-bottom: 0;
+}
+
+/* contact-mode-cards */
+
+.contact-item{
+ width: 350px;
+ display: flex;
+ align-items: center;
+ gap: 30px;
+ margin-bottom: 50px;
+ box-shadow: 0 0 20px #eeeeee;
+ padding: 25px 30px;
+}
+.contact-item h5{
+font-size: 18px;
+font-weight: 600;
+}
+.contact-item p{
+font-size: 14px;
+font-weight: 400;
+}
+
+/* RIGHT COLUMN-CONTACT US FORM */
+
+.right-column{
+  width: 50%;
+  padding: 40px;
+  box-shadow: 0px 0px 15px #eeeeee; 
+}
+form .label{
+ width: 100%;
+ background-color: #ffffff;
+ padding: 10px 0px;
+ font-size: 14px;
+ font-weight: 500;
+}
+.input input{
+ width: 100%;
+ height: 40px;
+ border: none;
+ margin-bottom: 20px;
+ padding: 0 20px;
+ background-color: #eeeeee;
+ border-radius: 20px;
+ font-size: 14px;
+
+ 
+}
+.input input::placeholder{
+ font-size: 14px;
+
+}
+
+.text-area textarea{
+
+    width: 100%;
+    min-height: 120px;
+    border: none;
+    margin-bottom: 20px;
+    padding: 15px 20px;
+    background-color: #eeeeee;
+    border-radius: 20px;
+    font-size: 14px;
+    resize: vertical;
+
+ 
+}
+
+form button{
+  background-color: #222222;
+  color: #ffffff;
+  margin-top: 20px;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 25px;
+
+}
+form button:hover{
+  background-color: #f35525;
+}
+
+ /* GOOGLE MAP SECTION */
+.google-map-container{
+  margin-top: 80px;
+  margin-bottom: 100px;
+}
+
+
+/* FOOTER SECTION */
+
+.footerSection{
+    width: 100%;
+    background-color: #1e1e1e;
+    padding: 30px 0;
+    /* margin-top: -50px; */
+}
+.footerContent{
+    text-align: center;
+}
+/* COPYRIGHT TEXT */
+.footerContent p{
+
+color: #ffffff;
+
+font-size: 13px;
+
+font-weight: 400;
+
+margin: 0;
+
+line-height: 1.8;
+
+}

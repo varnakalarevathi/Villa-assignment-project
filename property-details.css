@@ -1,0 +1,594 @@
+*{
+ margin: 0;
+ padding: 0;
+ font-family: Arial, Helvetica, sans-serif;
+ box-sizing: border-box;
+ list-style: none;
+ 
+}
+ /* ================= TOP HEADER =================  */
+
+ .headerTop{
+  background-color: #ffffff;
+  padding: 8px 0;
+  border-bottom: 1px solid #eeeeee;
+ }
+
+ /* Email and Location */
+ .topContact{
+  display: flex;
+  align-items: center;
+  gap: 25px;
+
+ }
+
+ .contactItem{
+ display: inline-flex;
+ align-items: center;
+ gap: 6px;
+
+ font-size: 12px;
+ color: #777777;
+
+ white-space: nowrap;
+ }
+
+ .contactItem i{
+ color: #f35525;
+ font-size: 16px;
+
+}
+
+/* Social Media Icons */
+
+.socialMediaIcon{
+  display: flex;
+ justify-content: flex-end;
+ align-items: center;
+ gap: 8px;
+}
+.socialMediaIcon a{
+  display: inline-flex;
+ justify-content: center;
+ align-items: center;
+
+ width: 25px;
+ height: 25px;
+
+ background-color: #eeeeee;
+ color: #777777;
+ text-decoration: none;
+ border-radius: 50%;
+
+
+ font-size: 12;
+
+ transition: 0.3s;
+}
+.socialMediaIcon a:hover{
+  background-color: #f35525;
+  color: #ffffff;
+}
+/* ================= NAVIGATION BAR ================= */
+.villaNavbar{
+  background-color: #ffffff;
+  padding: 12px 0;
+}
+/* VILLA Logo */
+.villaLogo{
+   font-size: 20px;
+ font-weight: 800;
+ color: #222222 !important;
+ letter-spacing: 1px;
+}
+/* Navigation Links */
+
+.villaNavbar .navbar-nav{
+  gap: 20px;
+}
+.navbar-nav  .nav-link{
+  font-size: 12px;
+    font-weight: 800;
+    color: #222222;
+
+    transition: color 0.3s;
+}
+#navbarMenu .active {
+    color: #f35525;
+}
+.nav-link:hover{
+ color: #f35525;
+}
+
+/* ================= SCHEDULE A VISIT BUTTON ================= */
+
+.scheduleButton {
+    position: relative;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    height: 30px;
+    padding: 0 20px 0 40px;
+
+    background-color: #1e1e1e;
+    color: #ffffff;
+
+    border-radius: 25px;
+    text-decoration: none;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    white-space: nowrap;
+
+    transition: background-color 0.3s ease;
+}
+
+/* Red Calendar Circle */
+
+.calendarIcon {
+    position: absolute;
+
+    left: 0;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 25px;
+    height: 25px;
+
+    background-color: #f35525;
+    color: #ffffff;
+
+    border-radius: 50%;
+
+    font-size: 15px;
+    z-index: 2;
+}
+
+
+
+.scheduleButton:hover {
+    background-color: #f35525;
+    color: #ffffff;
+}
+
+
+/* =====================================================
+     PAGE BANNER SECTION_SINGLE PROPERTIES
+===================================================== */
+
+ /*property-details-page-banner */
+.property-details-page-banner{
+  width: 100%;
+  height: 300px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+
+  background-image: url("./images/page-heading-bg.jpg");
+  background-size: cover;
+
+}
+ .property-page-banner {
+    width: 100%;
+    height: 300px;
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+
+    background-image:
+       
+        url("./images/page-heading-bg.jpg");
+
+   
+    background-size: cover;
+}
+
+.property-details-page-heading h6{
+  width: 150px;
+background: #ffffff;
+color: #1e1e1e;
+font-size: 10px;
+font-weight: 700;
+text-transform: uppercase;
+margin-bottom: 20px;
+padding: 7px 0;
+margin-left: 130px;
+}
+
+.property-details-page-heading h1{
+  color: #ffffff;
+font-size: 36px;
+font-weight: 700;
+line-height: 1.4;
+}
+
+/* PROPERTY CARD */
+.propertyCard{
+     width: 100%;
+    background-color: #fafafa;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+/* PROPERTY IMAGE */
+
+.propertyImage{
+    width: 80%;
+    margin-bottom: 20px;
+}
+
+.propertyImage img{
+    width: 80%;
+    height: 320px;
+    object-fit: cover;
+    display: block;
+    border-radius: 5px;
+}
+
+/* PROPERTY HEADING */
+
+.property-category{
+  display: inline-block;
+
+    background-color: #fbd9cf;
+
+    color: #1e1e1e;
+
+    padding: 5px 10px;
+
+    font-size: 12px;
+
+    border-radius: 4px;
+
+    margin-top: 20px;
+
+
+}
+
+.property-heading h4{
+      font-size: 20px;
+
+    font-weight: 700;
+
+    margin-top: 12px;
+
+    margin-bottom: 25px;
+
+}
+ /* Property Description */
+.property-description {
+
+    border-top: 1px solid #eeeeee;
+
+    padding-top: 25px;
+
+    margin-top: 20px;
+
+}
+
+.property-description p {
+
+    font-size: 13px;
+
+    line-height: 1.8;
+
+    color: #4a4a4a;
+
+    margin-bottom: 20px;
+
+}
+
+ /* ACCORDION */
+.property-accordion{
+ margin-top: 40px;
+ box-shadow: 0px 5px 20px #eeeeee;
+}
+
+/* QUESTION-1 */
+.property-accordion .accordion-item{
+    border: none;
+
+    border-bottom: 1px solid #eeeeee;
+
+    background-color: #fafafa;
+
+}
+
+.property-accordion .accordion-button{
+    font-size: 14px;
+
+    font-weight: 500;
+
+    color: #1e1e1e;
+
+    background-color: #fafafa;
+
+    box-shadow: none;
+
+}
+
+.property-accordion .accordion-button:not(.collapsed){
+  color: #f35525;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.property-accordion .collapsed{
+    margin: 10px 0;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+.property-accordion .accordion-body{
+  font-size: 13px;
+
+  line-height: 1.6;
+  margin: 15px 0;
+
+}
+
+ /* PROPERTY INFORMATION CARD - RIGHT COLUMN */
+              
+ .property-info-card{
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.12);
+    margin-top: 20px;
+
+ }
+ 
+  .info-item{
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 15px 0;
+    border-bottom: 1px solid #eeeeee;
+
+  }
+  .info-item:last-child{
+    border-bottom: none;
+  }
+  .info-item img{
+    color: #f35525;
+    width: 50px;
+
+  }
+  .info-item h5{
+    font-size: 17px;
+    font-weight: 700;
+    margin: 0;
+
+  }
+
+  .info-item p{
+    font-size: 13px;
+    color: #aaaaaa;
+    margin: 3px 0 0;
+  }
+
+
+
+
+  /* BEST DEAL SECTION */
+.bestDealSection {
+width: 100%;
+padding-top: 80px;
+padding-bottom: 50px;
+background-color: #ffffff;
+}
+/* BEST DEAL HEADING */
+.bestDealHeading h6 {
+color: #f35525;
+font-size: 11px;
+font-weight: 700;
+text-transform: uppercase;
+margin-bottom: 20px;
+}
+.bestDealHeading h2 {
+color: #1e1e1e;
+font-size: 28px;
+font-weight: 700;
+line-height: 1.4;
+margin-bottom: 0;
+}
+
+
+
+/* PROPERTY CATEGORY BUTTONS */
+.propertyTabs {
+display: flex;
+justify-content: flex-end;
+align-items: center;
+gap: 15px;
+}
+.propertyTabs button {
+background-color: #1e1e1e;
+color: #ffffff;
+border: none;
+border-radius: 5px;
+
+padding: 15px 25px;
+
+font-size: 15px;
+font-weight: 600;
+
+cursor: pointer;
+}
+/* ACTIVE BUTTON */
+.propertyTabs button.active {
+background-color: #f35525;
+}
+
+
+
+
+
+/* PROPERTY DETAILS ROW */
+.PropertyDetailsRow {
+padding-top: 20px;
+padding-bottom: 50px;
+}
+/* COLUMN 1: PROPERTY INFORMATION CARD */
+.propertydetailsCard {
+width: 100%;
+padding: 20px;
+background-color: #ffffff;
+box-shadow: 0 0 15px rgba(0, 0, 0, 0.10);
+border-radius: 8px;
+}
+.propertydetailsCard ul {
+list-style: none;
+padding: 0;
+margin: 0;
+}
+.propertydetailsCard li {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 15px 0;
+border-bottom: 1px solid #eeeeee;
+}
+.propertydetailsCard li {
+border-bottom: none;
+}
+.propertydetailsCard span {
+color: #aaaaaa;
+font-size: 14px;
+}
+.propertydetailsCard strong {
+color: #1e1e1e;
+font-size: 16px;
+}
+
+
+/* COLUMN 2: PROPERTY IMAGE */
+.propertyMainImage {
+width: 100%;
+}
+.propertMainImage img {
+width: 100%;
+height: 350px;
+object-fit: cover;
+display: block;
+}
+
+
+/* COLUMN 3: PROPERTY DESCRIPTION */
+
+.propertyDescription {
+width: 100%;
+padding: 0px 40px;
+}
+.propertyDescription h4 {
+font-size: 18px;
+font-weight: 700;
+margin-bottom: 25px;
+color: #1e1e1e;
+}
+.propertyDescription p {
+font-size: 13px;
+line-height: 1.8;
+color: #555555;
+margin-bottom: 30px;
+
+}
+
+
+/* SCHEDULE BUTTON */
+.schedule-btn {
+    position: relative;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+
+    height: 30px;
+    padding: 0 20px 0 40px;
+
+    background-color: #1e1e1e;
+    color: #ffffff;
+
+    border-radius: 25px;
+    text-decoration: none;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    white-space: nowrap;
+
+    transition: background-color 0.3s;
+}
+
+/* Red Calendar Circle */
+
+.calendarIcon {
+    position: absolute;
+
+    left: -2px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 30px;
+    height: 30px;
+
+    background-color: #f35525;
+    color: #ffffff;
+
+    border-radius: 50%;
+
+    font-size: 15px;
+}
+
+
+
+
+/* FOOTER SECTION */
+
+.footerSection{
+    width: 100%;
+    background-color: #1e1e1e;
+    padding: 30px 0;
+    /* margin-top: -50px; */
+}
+.footerContent{
+    text-align: center;
+}
+/* COPYRIGHT TEXT */
+.footerContent p{
+
+color: #ffffff;
+
+font-size: 13px;
+
+font-weight: 400;
+
+margin: 0;
+
+line-height: 1.8;
+
+}
+
+
+  
